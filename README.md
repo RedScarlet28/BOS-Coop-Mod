@@ -1,5 +1,7 @@
 # Bet On Soldier — Campaign Co-op Mod
 
+![Bet On Soldier co-op gameplay](media/coop-showcase.gif)
+
 Play the **Bet On Soldier** single-player campaign together with friends over LAN
 (or a virtual LAN such as Radmin VPN / ZeroTier).
 
